@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="script.css">
+</head>
+<body>
+    <center>
+        <div class="header">
+            <h1>Grading system</h1>
+            <input type="number" placeholder="Enter your score here" id="enterScore" ><br>
+            <button onclick="showGrade()">Check Grade</button>
+            <div class="in" id="outcome"></div>
+    </div>
+    </center>
+</body>
+
+
+<script>
+    function showGrade(){
+    let score = Number(document.getElementById('enterScore').value)
+    if (score >= 75 && score <= 100){
+    outcome.innerHTML ='Exellent(A)'
+    } else if (score >= 65 && score <= 74){
+    outcome.innerHTML ='Good(B)'
+    } else if (score >= 50 && score <= 64){
+    outcome.innerHTML ='Credit(C)'
+    } else if (score >= 40 && score <= 49){
+    outcome.innerHTML ='Pass(D)'
+    } else if (score >= 0 && score <= 39){
+    outcome.innerHTML ='Fail(F)'
+    }
+    else{
+        outcome.innerHTML='invalid score'
+    }
+    }
+</script>
+</html>
